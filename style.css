@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap');
+
+/* Global reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Figtree', sans-serif;
+  background-color: hsl(47, 88%, 63%);
+}
+
+/* Center card */
+.blog {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 1.5rem;
+}
+
+/* CARD */
+.card {
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 16px;
+  width: 100%;
+  max-width: 420px;           /* responsive width */
+  padding: 20px;
+  text-align: left;
+
+  border: 2px solid black;
+  box-shadow: 6px 6px 0px 0px black;  /* only one box-shadow (nee old 1st line remove chesa) */
+}
+
+/* TOP IMAGE */
+.pic {
+  margin: 0 0 1.2rem 0;
+}
+
+.pic img {
+  border-radius: 12px;
+  display: block;
+  width: 100%;
+}
+
+/* BADGE */
+.button {
+  background-color: hsl(47, 88%, 63%);
+  color: black;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  border-radius: 6px;
+  display: inline-block;
+  margin-bottom: 12px;
+  margin-top: 4px;
+  border: 1px solid #000;
+}
+
+/* DATE */
+.date {
+  font-size: 0.85rem;
+  margin-bottom: 0.8rem;
+}
+
+/* HEADING & TEXT */
+.heading {
+  font-size: 1.25rem;   /* mobile size */
+  margin-bottom: 0.9rem;
+}
+
+.info {
+  font-size: 0.9rem;
+  color: hsl(0, 0%, 42%);
+  line-height: 1.4;
+  margin-bottom: 1.5rem;
+}
+
+/* AVATAR SECTION */
+.pic2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pic2 img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.pic2 h2 {
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+/* Tablet (≈600px+) */
+@media (min-width: 600px) {
+  .card {
+    padding: 24px;
+    max-width: 420px;
+  }
+
+  .heading {
+    font-size: 1.4rem;
+  }
+
+  .info {
+    font-size: 0.95rem;
+  }
+}
+
+/* Desktop (≈1024px+) */
+@media (min-width: 1024px) {
+  .card {
+    max-width: 450px;
+  }
+
+  .heading {
+    font-size: 1.5rem;
+  }
+
+  .info {
+    font-size: 1rem;
+  }
+}
